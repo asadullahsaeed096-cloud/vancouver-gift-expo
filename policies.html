@@ -1,0 +1,930 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Policies & Terms | Vancouver Gift Expo 2027</title>
+<meta name="description" content="Review exhibitor application guidelines, payment information, booth requirements and event policies for Vancouver Gift Expo 2027.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #101B55;
+    --cyan: #08BDEB;
+    --coral: #F52E55;
+    --gold: #FFBD32;
+    --white: #FFFFFF;
+    --light: #F3F6FC;
+    --dark: #17243B;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 145px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(120deg, rgba(16,27,85,.97), rgba(16,27,85,.83)),
+                url("images/policies.jpg") center/cover;
+    color: white;
+    padding: 85px 22px;
+}
+
+.hero-content {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.hero p {
+    max-width: 720px;
+    color: #e4eaff;
+    font-size: 18px;
+}
+
+section {
+    padding: 65px 22px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: var(--coral);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: #657086;
+    max-width: 720px;
+    margin: auto;
+}
+
+.policy-layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.policy-nav {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 10px;
+    position: sticky;
+    top: 100px;
+}
+
+.policy-nav h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.policy-nav a {
+    display: block;
+    text-decoration: none;
+    color: #536078;
+    padding: 9px 0;
+    border-bottom: 1px solid #e0e6ef;
+    font-size: 13px;
+}
+
+.policy-nav a:hover {
+    color: var(--coral);
+}
+
+.policy-content {
+    min-width: 0;
+}
+
+.policy-item {
+    padding: 0 0 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e3e8f0;
+    scroll-margin-top: 100px;
+}
+
+.policy-item h2 {
+    color: var(--navy);
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.policy-item h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 17px 0 7px;
+}
+
+.policy-item p {
+    color: #596579;
+    margin-bottom: 12px;
+}
+
+.policy-item ul {
+    padding-left: 22px;
+    color: #596579;
+    margin: 10px 0 15px;
+}
+
+.policy-item li {
+    margin-bottom: 7px;
+}
+
+.notice {
+    background: #fff7e5;
+    border-left: 5px solid var(--gold);
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.notice strong {
+    color: var(--navy);
+}
+
+.notice p {
+    margin: 5px 0 0;
+    color: #596579;
+}
+
+.light-section {
+    background: var(--light);
+}
+
+.payment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.payment-card {
+    background: white;
+    border-radius: 9px;
+    padding: 24px;
+    border-top: 4px solid var(--cyan);
+}
+
+.payment-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.payment-card p {
+    color: #657086;
+    font-size: 14px;
+}
+
+.payment-symbol {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.contact-box {
+    background: var(--navy);
+    color: white;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: center;
+}
+
+.contact-box h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact-box p {
+    color: #e0e8ff;
+    margin-bottom: 10px;
+}
+
+.contact-box a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--coral);
+    color: white !important;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #d91e43;
+}
+
+footer {
+    background: #0a123d;
+    color: white;
+    padding: 35px 22px;
+}
+
+.footer-content {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.copyright {
+    max-width: 1150px;
+    margin: 25px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    color: #bdc7e3;
+    font-size: 12px;
+}
+
+@media(max-width: 850px) {
+    .policy-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-nav {
+        position: static;
+    }
+
+    .payment-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    section {
+        padding: 48px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="Vancouver Gift Expo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="exhibitor.html">Apply to Exhibit</a>
+            <a href="exhibitors.html">Exhibitors</a>
+            <a href="buyers.html">Buyers</a>
+            <a href="directory.html">Directory</a>
+            <a href="policies.html" class="active">Policies</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<div class="hero">
+    <div class="hero-content">
+        <div class="hero-label">Vancouver Gift Expo 2027</div>
+
+        <h1>Policies, Guidelines & Event Information</h1>
+
+        <p>
+            Important information for exhibitors, buyers and event participants.
+            Please review these guidelines before applying or attending.
+        </p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Important Information</span>
+            <h2>Event Policies & Guidelines</h2>
+            <p>
+                These guidelines outline the general expectations and
+                procedures relating to participation in Vancouver Gift Expo 2027.
+            </p>
+        </div>
+
+        <div class="notice">
+            <strong>Important notice</strong>
+            <p>
+                This page provides general event information and is not a substitute
+                for a signed exhibitor agreement, invoice or written confirmation
+                from the organizer. Specific commercial terms should be confirmed
+                directly with Vancouver Gift Expo before payment.
+            </p>
+        </div>
+
+        <div class="policy-layout">
+
+            <aside class="policy-nav">
+                <h3>On This Page</h3>
+
+                <a href="#general">1. General Information</a>
+                <a href="#applications">2. Applications</a>
+                <a href="#allocation">3. Booth Allocation</a>
+                <a href="#payments">4. Payments</a>
+                <a href="#cancellations">5. Cancellations</a>
+                <a href="#setup">6. Setup and Dismantling</a>
+                <a href="#conduct">7. Exhibitor Conduct</a>
+                <a href="#products">8. Products and Displays</a>
+                <a href="#safety">9. Safety and Security</a>
+                <a href="#marketing">10. Marketing</a>
+                <a href="#visitors">11. Visitors and Buyers</a>
+                <a href="#privacy">12. Privacy</a>
+                <a href="#changes">13. Changes and Updates</a>
+                <a href="#contact">14. Contact</a>
+            </aside>
+
+            <div class="policy-content">
+
+                <article class="policy-item" id="general">
+                    <h2>1. General Information</h2>
+
+                    <p>
+                        Vancouver Gift Expo 2027 is planned to take place at
+                        PNE Forum Building, 2901 East Hastings Street,
+                        Vancouver, British Columbia, Canada.
+                    </p>
+
+                    <p><strong>Spring Show:</strong> March 9–11, 2027</p>
+                    <p><strong>Fall Show:</strong> September 12–14, 2027</p>
+
+                    <p>
+                        Participation is subject to the organizer's application
+                        review, event arrangements, venue requirements and any
+                        applicable written agreement.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="applications">
+                    <h2>2. Exhibitor Applications</h2>
+
+                    <p>
+                        Businesses interested in exhibiting should complete the
+                        official exhibitor application form.
+                    </p>
+
+                    <ul>
+                        <li>Provide accurate company and contact information.</li>
+                        <li>Describe the products and services intended for display.</li>
+                        <li>Select the preferred show and booth size.</li>
+                        <li>Indicate any additional equipment or service requirements.</li>
+                        <li>Review the application details before submission.</li>
+                    </ul>
+
+                    <p>
+                        Submission of an application does not automatically
+                        guarantee acceptance or booth assignment.
+                    </p>
+
+                    <p>
+                        The organizer may contact applicants to request
+                        additional information or clarify application details.
+                    </p>
+
+                    <a href="exhibitor.html" class="btn">Open Application Form</a>
+                </article>
+
+                <article class="policy-item" id="allocation">
+                    <h2>3. Booth Allocation and Exhibition Space</h2>
+
+                    <p>
+                        Booth requests are subject to availability and
+                        confirmation by the event organizer.
+                    </p>
+
+                    <ul>
+                        <li>Requested booth sizes must be confirmed by the organizer.</li>
+                        <li>Corner booth requests are subject to availability.</li>
+                        <li>Additional equipment and services may involve extra charges.</li>
+                        <li>Exhibitors should not occupy space outside their assigned area.</li>
+                        <li>Any changes to booth requirements should be communicated in advance.</li>
+                    </ul>
+
+                    <p>
+                        A requested location or booth preference should not be
+                        considered confirmed until the organizer provides written
+                        confirmation.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="payments">
+                    <h2>4. Payments and Financial Information</h2>
+
+                    <p>
+                        Booth charges, applicable taxes, additional services
+                        and payment deadlines should be confirmed through the
+                        official invoice or written payment instructions.
+                    </p>
+
+                    <p>
+                        Where the organizer's agreement specifies a deposit
+                        or balance schedule, exhibitors are expected to follow
+                        the dates and amounts stated in that agreement.
+                    </p>
+
+                    <h3>Payment methods</h3>
+
+                    <div class="payment-grid">
+
+                        <div class="payment-card">
+                            <div class="payment-symbol">💳</div>
+                            <h3>Credit Cards</h3>
+                            <p>
+                                Visa, Mastercard and American Express may be
+                                selected as requested payment methods, subject
+                                to organizer confirmation and availability of
+                                an authorized payment facility.
+                            </p>
+                        </div>
+
+                        <div class="payment-card">
+                            <div class="payment-symbol">🏦</div>
+                            <h3>Interac e-Transfer</h3>
+                            <p>
+                                E-transfer payment instructions should be
+                                confirmed with the organizer before sending
+                                any funds.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="notice">
+                        <strong>Payment security</strong>
+                        <p>
+                            Do not send card numbers, security codes or banking
+                            passwords through the website application form or
+                            ordinary email. Card payments should only be made
+                            through an authorized secure payment facility.
+                        </p>
+                    </div>
+
+                    <p>
+                        Always verify the recipient and payment details
+                        independently before transferring money. Keep your
+                        payment receipt for reference.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="cancellations">
+                    <h2>5. Cancellations, Withdrawals and Refunds</h2>
+
+                    <p>
+                        Exhibitors who wish to withdraw an application or
+                        cancel a confirmed booking should contact the organizer
+                        in writing as soon as possible.
+                    </p>
+
+                    <p>
+                        Any cancellation charges, refund eligibility, deadlines
+                        or transfer arrangements must be governed by the
+                        applicable signed agreement or written terms supplied
+                        by the organizer.
+                    </p>
+
+                    <div class="notice">
+                        <strong>Before making a payment</strong>
+                        <p>
+                            Request and review the applicable cancellation
+                            and refund conditions in writing. Do not assume
+                            that deposits or payments are refundable.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="policy-item" id="setup">
+                    <h2>6. Booth Setup and Dismantling</h2>
+
+                    <p>
+                        Exhibitors should follow the official exhibitor
+                        schedule and instructions provided before the event.
+                    </p>
+
+                    <ul>
+                        <li>Observe the assigned setup and dismantling schedule.</li>
+                        <li>Keep aisles and emergency access routes clear.</li>
+                        <li>Use only the assigned exhibition space.</li>
+                        <li>Secure merchandise and display equipment appropriately.</li>
+                        <li>Do not dismantle or remove displays before the permitted time.</li>
+                        <li>Remove personal property and waste as instructed.</li>
+                    </ul>
+
+                    <p>
+                        Specific access times, loading procedures and venue
+                        instructions will be communicated by the organizer
+                        when available.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="conduct">
+                    <h2>7. Exhibitor Conduct</h2>
+
+                    <p>
+                        All participants are expected to behave professionally
+                        and respectfully throughout the event.
+                    </p>
+
+                    <ul>
+                        <li>Respect other exhibitors, buyers, visitors and staff.</li>
+                        <li>Avoid obstructing neighbouring booths and walkways.</li>
+                        <li>Maintain a clean and presentable display area.</li>
+                        <li>Follow reasonable instructions from event staff and venue personnel.</li>
+                        <li>Avoid disruptive or unsafe behaviour.</li>
+                    </ul>
+
+                    <p>
+                        Concerns or disputes should be brought to the attention
+                        of the event organizer.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="products">
+                    <h2>8. Products, Displays and Demonstrations</h2>
+
+                    <p>
+                        Exhibitors are responsible for ensuring that their
+                        displayed products, demonstrations and promotional
+                        activities comply with applicable laws and venue rules.
+                    </p>
+
+                    <ul>
+                        <li>Products should be accurately represented.</li>
+                        <li>Exhibitors should have the necessary rights and permissions for their products and branding.</li>
+                        <li>Any required product approvals, licences or permits remain the exhibitor's responsibility.</li>
+                        <li>Demonstrations must not create unreasonable noise, obstruction or safety risks.</li>
+                        <li>Electrical and other technical equipment must meet applicable safety requirements.</li>
+                    </ul>
+
+                    <p>
+                        The organizer may request that an item or activity be
+                        modified or removed where necessary for compliance,
+                        safety or event operations.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="safety">
+                    <h2>9. Safety, Security and Responsibility</h2>
+
+                    <p>
+                        Participants must comply with venue safety rules,
+                        applicable regulations and instructions from authorized
+                        event personnel.
+                    </p>
+
+                    <ul>
+                        <li>Keep emergency exits and access routes unobstructed.</li>
+                        <li>Report accidents, hazards and suspicious activity to event staff.</li>
+                        <li>Do not use unsafe electrical connections or equipment.</li>
+                        <li>Secure valuables and personal belongings.</li>
+                        <li>Follow venue instructions concerning fire and emergency procedures.</li>
+                    </ul>
+
+                    <p>
+                        Exhibitors are responsible for their own merchandise,
+                        equipment, staff and business activities, subject to
+                        applicable law and the terms of their agreement.
+                    </p>
+
+                    <p>
+                        Exhibitors should obtain any insurance appropriate
+                        to their business and participation. Specific insurance
+                        requirements should be confirmed with the organizer.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="marketing">
+                    <h2>10. Marketing, Photography and Promotion</h2>
+
+                    <p>
+                        Exhibitors may promote their participation using
+                        approved event information and their own business
+                        marketing materials.
+                    </p>
+
+                    <p>
+                        The organizer may use event-related photographs,
+                        videos and promotional materials for marketing and
+                        reporting purposes, subject to applicable privacy
+                        requirements and permissions.
+                    </p>
+
+                    <p>
+                        Exhibitors should respect the intellectual property
+                        rights, trademarks and promotional materials of
+                        other businesses.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="visitors">
+                    <h2>11. Visitors and Buyers</h2>
+
+                    <p>
+                        Visitors and buyers are expected to follow venue
+                        instructions and respect exhibitors and other
+                        participants.
+                    </p>
+
+                    <p>
+                        Admission, visitor registration, eligibility and
+                        event hours should be confirmed through the official
+                        event information or organizer.
+                    </p>
+
+                    <p>
+                        Any purchases, orders, wholesale arrangements or
+                        agreements made between buyers and exhibitors are
+                        separate business transactions between those parties,
+                        unless otherwise agreed in writing.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="privacy">
+                    <h2>12. Privacy and Personal Information</h2>
+
+                    <p>
+                        Information submitted through event applications
+                        and enquiries may be used for event administration,
+                        application processing, communication and related
+                        operational purposes.
+                    </p>
+
+                    <p>
+                        Personal information should be handled in accordance
+                        with applicable privacy laws and the organizer's
+                        privacy practices.
+                    </p>
+
+                    <p>
+                        Applicants should provide accurate information and
+                        avoid including sensitive financial information
+                        in ordinary website forms or emails.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="changes">
+                    <h2>13. Event Changes and Updates</h2>
+
+                    <p>
+                        Event arrangements, schedules, participating
+                        exhibitors and operational details may be updated
+                        when necessary.
+                    </p>
+
+                    <p>
+                        Where changes affect confirmed participants,
+                        the organizer should communicate relevant updates
+                        through the contact details provided during
+                        registration or application.
+                    </p>
+
+                    <p>
+                        Participants should review official communications
+                        before the event and follow the latest confirmed
+                        instructions.
+                    </p>
+                </article>
+
+                <article class="policy-item" id="contact">
+                    <h2>14. Contact the Organizer</h2>
+
+                    <p>
+                        For questions about these guidelines, exhibitor
+                        applications, booth arrangements, payment instructions
+                        or visitor information, contact Vancouver Gift Expo.
+                    </p>
+
+                    <p><strong>Telephone:</strong> 604.761.0400</p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <a href="mailto:vancouvergiftexpo.ca2027@gmail.com">
+                            vancouvergiftexpo.ca2027@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Venue:</strong> PNE Forum Building,
+                        2901 East Hastings Street, Vancouver, BC, Canada.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="light-section">
+    <div class="container">
+
+        <div class="contact-box">
+            <h2>Need More Information?</h2>
+
+            <p>
+                Contact the Vancouver Gift Expo team for clarification
+                before submitting your application or making a payment.
+            </p>
+
+            <p>Telephone: 604.761.0400</p>
+
+            <p>
+                Email:
+                <a href="mailto:vancouvergiftexpo.ca2027@gmail.com">
+                    vancouvergiftexpo.ca2027@gmail.com
+                </a>
+            </p>
+
+            <a href="exhibitor.html" class="btn">Exhibitor Application</a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Vancouver Gift Expo 2027</h3>
+            <p>Discover. Connect. Exhibit.</p>
+            <p>604.761.0400</p>
+            <p>
+                <a href="mailto:vancouvergiftexpo.ca2027@gmail.com">
+                    vancouvergiftexpo.ca2027@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="exhibitor.html">Apply</a>
+            <a href="exhibitors.html">Exhibitors</a>
+            <a href="buyers.html">Buyers</a>
+            <a href="directory.html">Directory</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2027 Vancouver Gift Expo. All rights reserved.
+    </div>
+
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = mainNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+mainNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+document.addEventListener("click", function (event) {
+    if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    }
+});
+</script>
+
+</body>
+</html>
