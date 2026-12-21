@@ -1,0 +1,848 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Buyers | Vancouver Gift Expo 2027</title>
+<meta name="description" content="Discover products, connect with exhibitors and explore business opportunities at Vancouver Gift Expo 2027.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #101B55;
+    --cyan: #08BDEB;
+    --coral: #F52E55;
+    --gold: #FFBD32;
+    --white: #FFFFFF;
+    --light: #F3F6FC;
+    --dark: #17243B;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 145px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(120deg, rgba(16,27,85,.96), rgba(16,27,85,.78)),
+                url("images/buyers.jpg") center/cover;
+    color: white;
+    padding: 100px 22px;
+}
+
+.hero-content {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.1;
+    max-width: 780px;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #e5eaff;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: var(--coral);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #d91e43;
+}
+
+section {
+    padding: 70px 22px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.section-heading span {
+    color: var(--coral);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: #657086;
+    max-width: 720px;
+    margin: auto;
+}
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.intro h2 {
+    color: var(--navy);
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #596579;
+    margin-bottom: 15px;
+}
+
+.intro-image {
+    min-height: 360px;
+    border-radius: 12px;
+    background: linear-gradient(rgba(16,27,85,.1), rgba(16,27,85,.1)),
+                url("images/buyer-meeting.jpg") center/cover;
+    background-color: var(--light);
+}
+
+.light-section {
+    background: var(--light);
+}
+
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.audience-card {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--cyan);
+}
+
+.audience-card .symbol {
+    font-size: 32px;
+}
+
+.audience-card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.audience-card p {
+    color: #657086;
+    font-size: 14px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.category {
+    background: var(--navy);
+    color: white;
+    padding: 25px 18px;
+    border-radius: 8px;
+    text-align: center;
+    transition: .2s;
+}
+
+.category:hover {
+    background: var(--coral);
+    transform: translateY(-3px);
+}
+
+.category h3 {
+    font-size: 16px;
+}
+
+.category p {
+    font-size: 12px;
+    color: #e0e8ff;
+    margin-top: 6px;
+}
+
+.benefit-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.benefit-row {
+    display: flex;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid #e1e6ef;
+}
+
+.check {
+    background: var(--cyan);
+    color: var(--navy);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.benefit-row h3 {
+    color: var(--navy);
+}
+
+.benefit-row p {
+    color: #657086;
+    font-size: 14px;
+}
+
+.visit-section {
+    background: var(--navy);
+    color: white;
+}
+
+.visit-section .section-heading h2,
+.visit-section .section-heading p {
+    color: white;
+}
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.visit-card {
+    padding: 28px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 9px;
+}
+
+.visit-card h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.visit-card p {
+    color: #e2e8ff;
+}
+
+.visit-card strong {
+    color: white;
+}
+
+.faq {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #e2e6ef;
+}
+
+.faq-item h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.faq-item p {
+    color: #657086;
+}
+
+.cta {
+    text-align: center;
+    background: var(--light);
+}
+
+.cta h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    color: #657086;
+}
+
+footer {
+    background: #0a123d;
+    color: white;
+    padding: 35px 22px;
+}
+
+.footer-content {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.copyright {
+    max-width: 1150px;
+    margin: 25px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    color: #bdc7e3;
+    font-size: 12px;
+}
+
+@media(max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .intro,
+    .audience-grid,
+    .visit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+}
+
+@media(max-width: 450px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="Vancouver Gift Expo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="exhibitor.html">Apply to Exhibit</a>
+            <a href="exhibitors.html">Exhibitors</a>
+            <a href="buyers.html" class="active">Buyers</a>
+            <a href="directory.html">Directory</a>
+            <a href="policies.html">Policies</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<div class="hero">
+    <div class="hero-content">
+        <div class="hero-label">For Buyers & Retail Professionals</div>
+
+        <h1>Discover Products. Find Inspiration. Grow Your Business.</h1>
+
+        <p>
+            Explore product collections, meet suppliers and discover new
+            business opportunities at Vancouver Gift Expo 2027.
+        </p>
+
+        <a href="#visit" class="btn">Plan Your Visit</a>
+    </div>
+</div>
+
+<section>
+    <div class="container intro">
+
+        <div>
+            <h2>Your Next Favourite Supplier Could Be Here.</h2>
+
+            <p>
+                Vancouver Gift Expo is an opportunity for buyers and retail
+                professionals to discover products, explore collections and
+                connect directly with businesses presenting their offerings.
+            </p>
+
+            <p>
+                Whether you operate a gift shop, retail store, online shop,
+                department store or wholesale business, the expo offers an
+                environment to explore products and meet potential suppliers.
+            </p>
+
+            <p>
+                Meet exhibitors, ask questions, learn about their products
+                and discuss possible business relationships.
+            </p>
+
+            <a href="directory.html" class="btn">Explore Product Categories</a>
+        </div>
+
+        <div class="intro-image" role="img" aria-label="Buyer and exhibitor meeting"></div>
+
+    </div>
+</section>
+
+<section class="light-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Who Should Attend?</span>
+            <h2>Designed for Business Buyers</h2>
+            <p>
+                The event welcomes professionals and businesses interested
+                in discovering products and developing supplier relationships.
+            </p>
+        </div>
+
+        <div class="audience-grid">
+
+            <div class="audience-card">
+                <div class="symbol">🏬</div>
+                <h3>Retail Store Owners</h3>
+                <p>Discover products and explore merchandise opportunities for your retail business.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">🎁</div>
+                <h3>Gift Shop Buyers</h3>
+                <p>Explore gift collections, seasonal products and distinctive merchandise.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">📦</div>
+                <h3>Wholesale Buyers</h3>
+                <p>Meet businesses and explore potential wholesale and distribution relationships.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">💻</div>
+                <h3>Online Retailers</h3>
+                <p>Discover products that may complement your online store and customer offering.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">🛍️</div>
+                <h3>Independent Buyers</h3>
+                <p>Explore new products and connect with businesses across different product categories.</p>
+            </div>
+
+            <div class="audience-card">
+                <div class="symbol">🤝</div>
+                <h3>Industry Professionals</h3>
+                <p>Meet exhibitors and develop connections within the gift and retail industry.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Explore the Show</span>
+            <h2>Discover a Variety of Product Categories</h2>
+            <p>
+                Explore different product areas and discover exhibitors
+                whose collections may suit your business.
+            </p>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category">
+                <h3>Gifts & Souvenirs</h3>
+                <p>Gift ideas and keepsakes</p>
+            </div>
+
+            <div class="category">
+                <h3>Home & Living</h3>
+                <p>Decor and lifestyle products</p>
+            </div>
+
+            <div class="category">
+                <h3>Fashion & Accessories</h3>
+                <p>Personal style and accessories</p>
+            </div>
+
+            <div class="category">
+                <h3>Jewellery</h3>
+                <p>Jewellery and decorative pieces</p>
+            </div>
+
+            <div class="category">
+                <h3>Handmade Products</h3>
+                <p>Crafted and artisan products</p>
+            </div>
+
+            <div class="category">
+                <h3>Food & Specialty Gifts</h3>
+                <p>Specialty gift products</p>
+            </div>
+
+            <div class="category">
+                <h3>Stationery</h3>
+                <p>Paper goods and accessories</p>
+            </div>
+
+            <div class="category">
+                <h3>Seasonal Products</h3>
+                <p>Holiday and seasonal collections</p>
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#657086;font-size:13px;margin-top:20px;">
+            Product categories are indicative and do not guarantee that every category will be represented.
+        </p>
+
+    </div>
+</section>
+
+<section class="light-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Make the Most of Your Visit</span>
+            <h2>Why Attend Vancouver Gift Expo?</h2>
+        </div>
+
+        <div class="benefit-list">
+
+            <div class="benefit-row">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Discover New Products</h3>
+                    <p>Explore products and collections from participating exhibitors.</p>
+                </div>
+            </div>
+
+            <div class="benefit-row">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Meet Suppliers Directly</h3>
+                    <p>Speak with exhibitors and learn more about their businesses and offerings.</p>
+                </div>
+            </div>
+
+            <div class="benefit-row">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Explore Business Opportunities</h3>
+                    <p>Discuss potential wholesale, retail and distribution arrangements directly with suppliers.</p>
+                </div>
+            </div>
+
+            <div class="benefit-row">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Compare Product Collections</h3>
+                    <p>Explore different products and consider which ones may suit your customers.</p>
+                </div>
+            </div>
+
+            <div class="benefit-row">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Build Industry Connections</h3>
+                    <p>Develop professional relationships with exhibitors and other industry participants.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="visit-section" id="visit">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Plan Your Visit</span>
+            <h2>Vancouver Gift Expo 2027</h2>
+            <p>Choose the show dates that work best for your schedule.</p>
+        </div>
+
+        <div class="visit-grid">
+
+            <div class="visit-card">
+                <h3>Spring Show</h3>
+                <p><strong>March 9–11, 2027</strong></p>
+                <p>Tuesday to Thursday</p>
+                <p>Explore products and meet participating exhibitors during the spring event.</p>
+            </div>
+
+            <div class="visit-card">
+                <h3>Fall Show</h3>
+                <p><strong>September 12–14, 2027</strong></p>
+                <p>Sunday to Tuesday</p>
+                <p>Discover participating businesses and explore new product collections.</p>
+            </div>
+
+            <div class="visit-card">
+                <h3>Event Venue</h3>
+                <p><strong>PNE Forum Building</strong></p>
+                <p>2901 East Hastings Street</p>
+                <p>Vancouver, BC, Canada</p>
+            </div>
+
+            <div class="visit-card">
+                <h3>Visitor Information</h3>
+                <p>For questions about attending, visitor registration and event arrangements, contact the organizer.</p>
+                <p><strong>Phone:</strong> 604.761.0400</p>
+                <p><strong>Email:</strong> vancouvergiftexpo.ca2027@gmail.com</p>
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#dce5ff;font-size:13px;margin-top:25px;">
+            Visitor hours, registration arrangements and admission details should be confirmed with the organizer.
+        </p>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Visitor Questions</span>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq">
+
+            <div class="faq-item">
+                <h3>Who can attend Vancouver Gift Expo?</h3>
+                <p>
+                    The event is intended for buyers, retailers, gift shop owners,
+                    wholesalers, independent businesses and other interested industry professionals.
+                    Please confirm visitor eligibility and admission arrangements with the organizer.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Do I need to register before attending?</h3>
+                <p>
+                    Please contact the event organizer to confirm registration
+                    requirements and any visitor admission procedures.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I contact exhibitors before the event?</h3>
+                <p>
+                    You can explore the exhibitor directory as participating
+                    exhibitor information becomes available.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I discuss wholesale purchases with exhibitors?</h3>
+                <p>
+                    Buyers can speak directly with exhibitors about their products,
+                    wholesale terms, minimum orders and other business arrangements.
+                    Individual exhibitors determine their own terms.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Where is the event held?</h3>
+                <p>
+                    The event venue is PNE Forum Building, 2901 East Hastings Street,
+                    Vancouver, British Columbia, Canada.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>Get Ready to Discover Something New.</h2>
+        <p>Explore the participating exhibitors and prepare for your visit.</p>
+        <a href="directory.html" class="btn">Explore the Directory</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Vancouver Gift Expo 2027</h3>
+            <p>Discover. Connect. Exhibit.</p>
+            <p>604.761.0400</p>
+            <p>
+                <a href="mailto:vancouvergiftexpo.ca2027@gmail.com">
+                    vancouvergiftexpo.ca2027@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="exhibitor.html">Apply</a>
+            <a href="exhibitors.html">Exhibitors</a>
+            <a href="directory.html">Directory</a>
+            <a href="policies.html">Policies</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2027 Vancouver Gift Expo. All rights reserved.
+    </div>
+
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = mainNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+mainNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+document.addEventListener("click", function (event) {
+    if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    }
+});
+</script>
+
+</body>
+</html>
