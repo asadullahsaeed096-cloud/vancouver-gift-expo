@@ -1,0 +1,2274 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exhibitor Application | Vancouver Gift Expo 2027</title>
+
+<meta name="description" content="Apply to exhibit at Vancouver Gift Expo 2027. Explore booth options, exhibitor services, payment information and application details.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #101B55;
+    --cyan: #08BDEB;
+    --coral: #F52E55;
+    --gold: #FFBD32;
+    --white: #FFFFFF;
+    --light: #F3F6FC;
+    --dark: #17243B;
+    --muted: #65718A;
+    --border: #DCE3EF;
+    --green: #16865B;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--navy);
+}
+
+/* TOP CONTACT BAR */
+
+.top-bar {
+    background: var(--navy);
+    color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.top-bar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* WEBSITE HEADER */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 3px 15px rgba(16,27,85,0.10);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.brand-logo img {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 3px;
+    background: var(--navy);
+    border-radius: 3px;
+}
+
+.menu-toggle:hover {
+    background: var(--light);
+}
+
+.menu-toggle:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+/* DESKTOP NAVIGATION */
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.desktop-nav a:hover {
+    color: var(--coral);
+}
+
+.nav-apply {
+    background: var(--coral);
+    color: white !important;
+    padding: 11px 18px;
+    border-radius: 6px;
+}
+
+/* HAMBURGER DROPDOWN MENU */
+
+.menu-panel {
+    display: none;
+    position: fixed;
+    top: 75px;
+    left: 5%;
+    width: min(300px, 90%);
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 35px rgba(16,27,85,0.20);
+    padding: 12px;
+    z-index: 2000;
+}
+
+.menu-panel.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-panel a {
+    padding: 12px 14px;
+    text-decoration: none;
+    color: var(--navy);
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.menu-panel a:hover {
+    background: var(--light);
+    color: var(--coral);
+}
+
+/* HERO */
+
+.hero {
+    background:
+        linear-gradient(120deg, rgba(16,27,85,0.97), rgba(16,27,85,0.83)),
+        linear-gradient(45deg, var(--cyan), var(--navy));
+    color: white;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.hero .eyebrow {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.15;
+    margin-bottom: 17px;
+}
+
+.hero p {
+    max-width: 760px;
+    margin: auto;
+    font-size: 17px;
+    color: #E7EEFF;
+}
+
+.hero-buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-white {
+    background: white;
+    color: var(--navy);
+}
+
+.btn-coral {
+    background: var(--coral);
+    color: white;
+}
+
+/* EVENT DATES */
+
+.event-strip {
+    background: var(--cyan);
+    color: var(--navy);
+    padding: 17px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    text-align: center;
+    font-weight: bold;
+}
+
+.event-strip span {
+    font-size: 14px;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    width: min(1100px, 92%);
+    margin: 40px auto;
+}
+
+.intro-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    border-left: 6px solid var(--coral);
+    box-shadow: 0 5px 20px rgba(16,27,85,0.06);
+    margin-bottom: 30px;
+}
+
+.intro-card h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.intro-card p {
+    color: var(--muted);
+}
+
+.section {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(16,27,85,0.05);
+    scroll-margin-top: 95px;
+}
+
+.section-heading {
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 23px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 23px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.number {
+    display: inline-flex;
+    width: 31px;
+    height: 31px;
+    align-items: center;
+    justify-content: center;
+    background: var(--coral);
+    color: white;
+    border-radius: 50%;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+/* FORM FIELDS */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 13px;
+    color: var(--navy);
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px;
+    background: #FCFDFF;
+    color: var(--dark);
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(8,189,235,0.12);
+}
+
+input[readonly] {
+    background: #F0F3F8;
+    cursor: not-allowed;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.help {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.required {
+    color: var(--coral);
+}
+
+/* BOOTH PRICING */
+
+.booth-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+}
+
+.booth-card {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px;
+    background: #FBFCFF;
+}
+
+.booth-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.booth-card .price {
+    font-size: 22px;
+    color: var(--coral);
+    font-weight: 900;
+}
+
+.booth-card p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* NOTICES */
+
+.notice {
+    background: #FFF7E5;
+    border-left: 5px solid var(--gold);
+    padding: 16px;
+    border-radius: 6px;
+    margin: 18px 0;
+    font-size: 13px;
+}
+
+.info-box {
+    background: #EAF9FE;
+    border-left: 5px solid var(--cyan);
+    padding: 16px;
+    border-radius: 6px;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+/* CHECKBOXES */
+
+.check-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 10px;
+    background: #F8FAFE;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.check-item input {
+    width: auto;
+    margin-top: 4px;
+    accent-color: var(--coral);
+    flex-shrink: 0;
+}
+
+.check-item label {
+    font-weight: normal;
+    color: var(--dark);
+}
+
+/* PAYMENT INFORMATION */
+
+.payment-box {
+    background: #F8FAFE;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.payment-box h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.payment-email {
+    display: inline-block;
+    color: var(--coral);
+    font-size: 16px;
+    font-weight: bold;
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+
+.security-answer {
+    display: inline-block;
+    padding: 7px 12px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.terms-link {
+    color: var(--coral);
+    font-weight: bold;
+}
+
+/* PRICE CALCULATOR */
+
+.calculator {
+    background: #F8FAFE;
+    border: 2px solid var(--cyan);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 25px;
+}
+
+.calculator h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.calculator-intro {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.calculator-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.calculator-line strong {
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+.calculator-line.total {
+    border-bottom: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding-top: 17px;
+}
+
+.calculator-line.total strong {
+    color: var(--coral);
+    font-size: 24px;
+}
+
+.calculator-line.deposit {
+    background: #EAF9FE;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+.calculator-line.balance {
+    background: #FFF7E5;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+.calculator-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* SUBMISSION */
+
+.submit-area {
+    text-align: center;
+    padding: 15px 0 5px;
+}
+
+.submit-button {
+    background: var(--coral);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 16px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: var(--navy);
+}
+
+.submit-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    padding: 35px 5%;
+    margin-top: 45px;
+}
+
+.footer-content {
+    width: min(1100px, 100%);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+footer p,
+footer a {
+    color: #E7EEFF;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 25px;
+    padding-top: 17px;
+    text-align: center;
+    font-size: 12px;
+    color: #D1D9EE;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .site-header {
+        justify-content: flex-start;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .brand-logo img {
+        width: 165px;
+    }
+}
+
+@media (max-width: 650px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .event-strip {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 48px 5%;
+    }
+
+    .top-bar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .calculator {
+        padding: 15px;
+    }
+
+    .calculator-line {
+        font-size: 12px;
+    }
+
+    .calculator-line.total strong {
+        font-size: 19px;
+    }
+
+    .submit-button {
+        width: 100%;
+        padding: 15px 12px;
+    }
+
+    .brand-logo img {
+        width: 145px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP CONTACT BAR -->
+
+<div class="top-bar">
+    <span>Vancouver Gift Expo 2027 | Trade Show for Retail Buyers</span>
+
+    <span>
+        Call: <a href="tel:6047670400">604.767.0400</a>
+        &nbsp; | &nbsp;
+        <a href="mailto:VancouverGiftExpo.ca2027@gmail.com">
+            VancouverGiftExpo.ca2027@gmail.com
+        </a>
+    </span>
+</div>
+
+<!-- WEBSITE HEADER AND HAMBURGER MENU -->
+
+<header class="site-header">
+
+    <button class="menu-toggle" id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mainMenu">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <a href="index.html" class="brand-logo">
+        <img src="images/logo.png"
+        alt="Vancouver Gift Expo Logo">
+    </a>
+
+    <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="exhibitors.html">Exhibitors</a>
+        <a href="buyers.html">Buyers</a>
+        <a href="directory.html">Directory</a>
+        <a href="policies.html">Policies</a>
+        <a href="exhibitor.html" class="nav-apply">Apply Now</a>
+    </nav>
+
+</header>
+
+<!-- DROPDOWN MENU -->
+
+<div class="menu-panel" id="mainMenu">
+
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About the Expo</a>
+    <a href="exhibitors.html">Exhibitor Information</a>
+    <a href="exhibitor.html">Apply to Exhibit</a>
+    <a href="buyers.html">Buyer Information</a>
+    <a href="directory.html">Exhibitor Directory</a>
+    <a href="policies.html">Event Policies</a>
+    <a href="index.html#contact">Contact Us</a>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <span class="eyebrow">EXHIBITOR APPLICATIONS • 2027</span>
+
+    <h1>Become an Exhibitor!</h1>
+
+    <p>
+        Showcase your products, connect with qualified retail buyers,
+        introduce your brand to new markets and grow your business
+        at Vancouver Gift Expo 2027.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#application" class="btn btn-gold">
+            Start Your Application
+        </a>
+
+        <a href="policies.html" class="btn btn-white">
+            View Exhibitor Policies
+        </a>
+    </div>
+
+</section>
+
+<!-- EVENT DATES -->
+
+<div class="event-strip">
+    <span>SPRING SHOW: MARCH 9–11, 2027</span>
+    <span>FALL SHOW: SEPTEMBER 12–14, 2027</span>
+    <span>VANCOUVER, BRITISH COLUMBIA</span>
+</div>
+
+<main class="container">
+
+    <!-- INTRODUCTION -->
+
+    <div class="intro-card">
+
+        <h2>Welcome to Vancouver Gift Expo</h2>
+
+        <p>
+            Vancouver Gift Expo brings together giftware suppliers,
+            manufacturers, designers, artisans, wholesalers and retail
+            buyers. Exhibitors have the opportunity to display their
+            products, build business relationships and connect with
+            retailers looking for new and exciting merchandise.
+        </p>
+
+        <p style="margin-top:12px;">
+            Please complete all required sections of this application.
+            Submission of an application does not automatically guarantee
+            booth approval or assignment. The organizer will contact
+            applicants regarding application status and next steps.
+        </p>
+
+    </div>
+
+    <!-- LOCATION -->
+
+    <div class="intro-card">
+
+        <h2>Show Location</h2>
+
+        <p>
+            <strong>PNE Forum Building</strong><br>
+            2901 East Hastings Street<br>
+            Vancouver, BC, Canada
+        </p>
+
+        <p style="margin-top:10px;">
+            Questions about exhibiting?
+
+            <a href="mailto:VancouverGiftExpo.ca2027@gmail.com">
+                VancouverGiftExpo.ca2027@gmail.com
+            </a>
+
+            | 604.767.0400
+        </p>
+
+    </div>
+
+    <!-- APPLICATION FORM -->
+
+    <form
+        id="application"
+        action="https://formspree.io/f/xyejnbov"
+        method="POST"
+    >
+
+        <input type="hidden" name="_subject"
+        value="New Vancouver Gift Expo 2027 Exhibitor Application">
+
+        <!-- SECTION 1: SHOW SELECTION -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">1</span>Show Selection</h2>
+                <p>Select the Vancouver Gift Expo show you wish to attend.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field full">
+
+                    <label for="show">
+                        Preferred Show <span class="required">*</span>
+                    </label>
+
+                    <select id="show" name="Preferred Show" required>
+                        <option value="">Select your preferred show</option>
+                        <option>Spring Vancouver Gift Expo – March 9–11, 2027</option>
+                        <option>Fall Vancouver Gift Expo – September 12–14, 2027</option>
+                        <option>Both Spring and Fall 2027 Shows</option>
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="first-time">
+                        Is this your first time exhibiting?
+                    </label>
+
+                    <select id="first-time" name="First Time Exhibiting">
+                        <option value="">Please select</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="previous-show">
+                        Have you exhibited at Vancouver Gift Expo before?
+                    </label>
+
+                    <select id="previous-show"
+                    name="Previous Vancouver Gift Expo Exhibitor">
+                        <option value="">Please select</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 2: COMPANY INFORMATION -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">2</span>Company Information</h2>
+                <p>Provide the official details of your business.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field full">
+                    <label for="company">
+                        Company / Business Name <span class="required">*</span>
+                    </label>
+                    <input id="company" type="text"
+                    name="Company Name" required>
+                </div>
+
+                <div class="field full">
+                    <label for="address">
+                        Street Address <span class="required">*</span>
+                    </label>
+                    <input id="address" type="text"
+                    name="Street Address" required>
+                </div>
+
+                <div class="field full">
+                    <label for="address2">Address Line 2</label>
+                    <input id="address2" type="text"
+                    name="Address Line 2">
+                </div>
+
+                <div class="field">
+                    <label for="city">
+                        City <span class="required">*</span>
+                    </label>
+                    <input id="city" type="text" name="City" required>
+                </div>
+
+                <div class="field">
+                    <label for="province">Province / State</label>
+                    <input id="province" type="text"
+                    name="Province or State">
+                </div>
+
+                <div class="field">
+                    <label for="postal">Postal / ZIP Code</label>
+                    <input id="postal" type="text"
+                    name="Postal or ZIP Code">
+                </div>
+
+                <div class="field">
+                    <label for="country">
+                        Country <span class="required">*</span>
+                    </label>
+                    <input id="country" type="text"
+                    name="Country" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone">
+                        Business Phone <span class="required">*</span>
+                    </label>
+                    <input id="phone" type="tel"
+                    name="Business Phone" required>
+                </div>
+
+                <div class="field">
+                    <label for="fax">Fax Number</label>
+                    <input id="fax" type="text" name="Fax Number">
+                </div>
+
+                <div class="field">
+                    <label for="tollfree">Toll-Free Number</label>
+                    <input id="tollfree" type="text"
+                    name="Toll Free Number">
+                </div>
+
+                <div class="field">
+                    <label for="email">
+                        Business Email <span class="required">*</span>
+                    </label>
+                    <input id="email" type="email"
+                    name="Business Email" required>
+                </div>
+
+                <div class="field">
+                    <label for="website">Company Website</label>
+                    <input id="website" type="url"
+                    name="Company Website"
+                    placeholder="https://www.example.com">
+                </div>
+
+                <div class="field full">
+                    <label for="contact">
+                        Contact Person <span class="required">*</span>
+                    </label>
+                    <input id="contact" type="text"
+                    name="Contact Person" required>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 3: EXHIBITION SPACE -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">3</span>Exhibition Space Requirements</h2>
+                <p>Select the booth size that best suits your business.</p>
+            </div>
+
+            <div class="booth-grid">
+
+                <div class="booth-card">
+                    <h3>6 × 10 Handmade Booth</h3>
+                    <div class="price">$899</div>
+                    <p>Plus applicable GST. For handmade and qualifying Unique to BC exhibitors only.</p>
+                </div>
+
+                <div class="booth-card">
+                    <h3>10 × 10 Booth</h3>
+                    <div class="price">$1,450</div>
+                    <p>Standard exhibition space.</p>
+                </div>
+
+                <div class="booth-card">
+                    <h3>10 × 15 Booth</h3>
+                    <div class="price">$2,075</div>
+                    <p>Includes a stated $100 saving compared with individual 10 × 10 pricing.</p>
+                </div>
+
+                <div class="booth-card">
+                    <h3>10 × 20 Booth</h3>
+                    <div class="price">$2,800</div>
+                    <p>Includes a stated $100 saving.</p>
+                </div>
+
+                <div class="booth-card">
+                    <h3>10 × 30 Booth</h3>
+                    <div class="price">$4,050</div>
+                    <p>Includes a stated $300 saving.</p>
+                </div>
+
+                <div class="booth-card">
+                    <h3>20 × 20 Booth</h3>
+                    <div class="price">$5,400</div>
+                    <p>Includes a stated $400 saving.</p>
+                </div>
+
+            </div>
+
+            <div class="notice">
+
+                <strong>Important:</strong>
+
+                Booth prices are shown in Canadian dollars. Applicable taxes,
+                special booth requirements and availability should be confirmed
+                with the organizer before payment. A corner booth surcharge
+                of $150 per corner applies where approved.
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+
+                    <label for="booth-size">
+                        Preferred Booth Size <span class="required">*</span>
+                    </label>
+
+                    <select id="booth-size"
+                    name="Preferred Booth Size" required>
+
+                        <option value="">Select booth size</option>
+
+                        <option>6 × 10 Handmade Booth – $899 plus applicable GST</option>
+
+                        <option>10 × 10 – $1,450</option>
+
+                        <option>10 × 15 – $2,075</option>
+
+                        <option>10 × 20 – $2,800</option>
+
+                        <option>10 × 30 – $4,050</option>
+
+                        <option>20 × 20 – $5,400</option>
+
+                        <option>Other / Please contact me</option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="quantity">
+                        Number of Booths Required
+                    </label>
+
+                    <input id="quantity" type="number"
+                    min="0" step="1" value="0"
+                    name="Number of Booths Required">
+
+                </div>
+
+                <div class="field">
+
+                    <label for="corner">
+                        Would you prefer a corner booth?
+                    </label>
+
+                    <select id="corner" name="Corner Booth Preference">
+                        <option value="">Please select</option>
+                        <option>Yes – subject to availability and $150 surcharge per corner</option>
+                        <option>No</option>
+                        <option>Either is acceptable</option>
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="corner-quantity">
+                        Number of Corner Booths Requested
+                    </label>
+
+                    <input id="corner-quantity" type="number"
+                    min="0" step="1" value="0"
+                    name="Number of Corner Booths Requested">
+
+                </div>
+
+                <div class="field">
+                    <label for="booth1">First Booth Location Preference</label>
+                    <input id="booth1" type="text"
+                    name="First Booth Location Preference">
+                </div>
+
+                <div class="field">
+                    <label for="booth2">Second Booth Location Preference</label>
+                    <input id="booth2" type="text"
+                    name="Second Booth Location Preference">
+                </div>
+
+                <div class="field">
+                    <label for="booth3">Third Booth Location Preference</label>
+                    <input id="booth3" type="text"
+                    name="Third Booth Location Preference">
+                </div>
+
+                <div class="field">
+                    <label for="total-space">Total Space Required</label>
+                    <input id="total-space" type="text"
+                    name="Total Space Required"
+                    placeholder="Example: 10 × 20">
+                </div>
+
+                <div class="field full">
+
+                    <label for="decor">
+                        Booth Decoration / Special Requirements
+                    </label>
+
+                    <textarea id="decor"
+                    name="Booth Decoration and Special Requirements"
+                    placeholder="Describe your display, equipment, special setup or other requirements."></textarea>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 4: FURNITURE AND SERVICES -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">4</span>Furniture and Additional Services</h2>
+                <p>Indicate any furniture or additional display items you may require.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="table4">4 ft Table – $75</label>
+                    <input id="table4" type="number"
+                    min="0" step="1" value="0"
+                    name="4ft Tables Quantity">
+                </div>
+
+                <div class="field">
+                    <label for="table6">6 ft Table – $80</label>
+                    <input id="table6" type="number"
+                    min="0" step="1" value="0"
+                    name="6ft Tables Quantity">
+                </div>
+
+                <div class="field">
+                    <label for="table8">8 ft Table – $85</label>
+                    <input id="table8" type="number"
+                    min="0" step="1" value="0"
+                    name="8ft Tables Quantity">
+                </div>
+
+                <div class="field">
+                    <label for="skirt">Preferred Table Skirt Colour</label>
+
+                    <select id="skirt" name="Preferred Table Skirt Colour">
+                        <option value="">Select colour</option>
+                        <option>Red</option>
+                        <option>Grey</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Black</option>
+                    </select>
+
+                </div>
+
+                <div class="field">
+                    <label for="carpet">Carpet Requirement</label>
+
+                    <select id="carpet" name="Carpet Requirement">
+                        <option value="">Select carpet requirement</option>
+                        <option>No carpet required</option>
+                        <option>10 × 10</option>
+                        <option>10 × 15</option>
+                        <option>10 × 20</option>
+                        <option>10 × 30</option>
+                        <option>Other – please specify below</option>
+                    </select>
+
+                </div>
+
+                <div class="field">
+                    <label for="carpet-colour">Preferred Carpet Colour</label>
+                    <input id="carpet-colour" type="text"
+                    name="Preferred Carpet Colour">
+                </div>
+
+                <div class="field full">
+
+                    <label for="other-services">
+                        Other Furniture or Services Required
+                    </label>
+
+                    <textarea id="other-services"
+                    name="Other Furniture and Services"
+                    placeholder="List any additional items or services you may need."></textarea>
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+                Furniture, carpet, electrical power, display rentals and other
+                services may be subject to additional charges and separate
+                supplier arrangements. Please confirm availability and costs
+                before ordering.
+            </div>
+
+            <!-- LIVE PRICE CALCULATOR -->
+
+            <div class="calculator">
+
+                <h3>Live Exhibitor Price Calculator</h3>
+
+                <p class="calculator-intro">
+                    Your estimated costs will update automatically as you select
+                    your booth size, booth quantity, corner booths and furniture.
+                    All prices are in Canadian dollars.
+                </p>
+
+                <div class="calculator-line">
+                    <span>Booth total</span>
+                    <strong id="calc-booth">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <span>Corner booth surcharge</span>
+                    <strong id="calc-corner">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <span>4 ft tables</span>
+                    <strong id="calc-table4">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <span>6 ft tables</span>
+                    <strong id="calc-table6">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <span>8 ft tables</span>
+                    <strong id="calc-table8">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <strong>Subtotal before GST</strong>
+                    <strong id="calc-subtotal">$0.00</strong>
+                </div>
+
+                <div class="calculator-line">
+                    <span>GST (5%)</span>
+                    <strong id="calc-gst">$0.00</strong>
+                </div>
+
+                <div class="calculator-line total">
+                    <span>ESTIMATED TOTAL</span>
+                    <strong id="calc-total">$0.00</strong>
+                </div>
+
+                <div class="calculator-line deposit">
+                    <span>Estimated 50% deposit</span>
+                    <strong id="calc-deposit">$0.00</strong>
+                </div>
+
+                <div class="calculator-line balance">
+                    <span>Estimated remaining balance</span>
+                    <strong id="calc-balance">$0.00</strong>
+                </div>
+
+                <p class="calculator-note">
+                    This is an estimate based on the quantities and prices entered.
+                    Carpet, electrical services and other unpriced services are not
+                    included. Final charges, tax treatment and payment amounts must
+                    be confirmed in your official invoice.
+                </p>
+
+            </div>
+
+            <!-- CALCULATED AMOUNTS SENT WITH APPLICATION -->
+
+            <input type="hidden" name="Calculated Booth Total"
+            id="hidden-booth-total">
+
+            <input type="hidden" name="Calculated Corner Total"
+            id="hidden-corner-total">
+
+            <input type="hidden" name="Calculated Furniture Total"
+            id="hidden-furniture-total">
+
+            <input type="hidden" name="Subtotal Before GST"
+            id="hidden-subtotal">
+
+            <input type="hidden" name="Calculated GST 5 Percent"
+            id="hidden-gst">
+
+            <input type="hidden" name="Estimated Grand Total Including GST"
+            id="hidden-grand-total">
+
+            <input type="hidden" name="Estimated 50 Percent Deposit"
+            id="hidden-deposit">
+
+            <input type="hidden" name="Estimated Remaining Balance"
+            id="hidden-balance">
+
+        </section>
+
+        <!-- SECTION 5: PRODUCT CATEGORIES -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">5</span>Product Categories</h2>
+                <p>Select all categories that describe the products you intend to exhibit.</p>
+            </div>
+
+            <div class="check-grid">
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Aboriginal Handcrafted Accessories"><label>Aboriginal Handcrafted Accessories</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Aromatherapy"><label>Aromatherapy</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Art"><label>Art</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Bed Bath Body"><label>Bed / Bath / Body</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Books"><label>Books</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Canadian Handcrafter"><label>Canadian Handcrafter</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Clocks Watches"><label>Clocks / Watches</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Collectibles"><label>Collectibles</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Fashion Accessories"><label>Fashion Accessories</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Fleece"><label>Fleece</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Floral"><label>Floral</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Garden"><label>Garden</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Gifts"><label>Gifts</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Glassware"><label>Glassware</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Gourmet Specialty Foods"><label>Gourmet / Specialty Foods</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Greeting Cards"><label>Greeting Cards</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Hats"><label>Hats</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Home Decor"><label>Home Decor</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Imported Handcrafted"><label>Imported Handcrafted</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Imprinted Merchandise"><label>Imprinted Merchandise</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Jewelry"><label>Jewelry</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Leather Goods"><label>Leather Goods</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Licenced Products"><label>Licenced Products</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Native Crafts"><label>Native Crafts</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Premium Incentive"><label>Premium Incentive</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Resort Apparel"><label>Resort Apparel</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Retail Software"><label>Retail Software</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Retail Supplies"><label>Retail Supplies</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Sculptures"><label>Sculptures</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Spa Candles Soap"><label>Spa / Candles / Soap</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Sportswear"><label>Sportswear</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Stationery"><label>Stationery</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Toy Novelty"><label>Toy / Novelty</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="T Shirts"><label>T-shirts</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Womens Mens Kids Wear"><label>Women's / Men's / Kids' Wear</label></div>
+
+                <div class="check-item"><input type="checkbox" name="Product Categories[]" value="Wood Carvings"><label>Wood Carvings</label></div>
+
+            </div>
+
+            <div class="field" style="margin-top:20px;">
+
+                <label for="products">
+                    Describe the products you intend to exhibit
+                    <span class="required">*</span>
+                </label>
+
+                <textarea id="products"
+                name="Product Description"
+                required
+                placeholder="Tell us about your products, brands, materials, designs and merchandise."></textarea>
+
+            </div>
+
+            <div class="field" style="margin-top:15px;">
+
+                <label for="product-brands">Product Brands / Names</label>
+
+                <input id="product-brands"
+                type="text"
+                name="Product Brands and Names">
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 6: PAYMENT TERMS -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">6</span>Payment Terms and Schedule</h2>
+                <p>Review the payment information before submitting your application.</p>
+            </div>
+
+            <div class="info-box">
+
+                <strong>Deposit:</strong>
+
+                A 50% deposit is indicated as due four months before
+                the relevant show. The remaining balance must be paid
+                by the applicable deadline confirmed by the organizer.
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+
+                    <label>Spring 2027 Balance Deadline</label>
+
+                    <input type="text"
+                    value="January 9, 2027"
+                    readonly>
+
+                </div>
+
+                <div class="field">
+
+                    <label>Fall 2027 Balance Deadline</label>
+
+                    <input type="text"
+                    value="July 9, 2027"
+                    readonly>
+
+                </div>
+
+            </div>
+
+            <div class="notice">
+
+                Payment dates and amounts must be confirmed with the organizer
+                in your official invoice or exhibitor agreement. Do not send
+                payment until you receive payment instructions and confirmation.
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 7: PAYMENT METHOD -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">7</span>Preferred Payment Method</h2>
+                <p>Select your preferred payment option.</p>
+            </div>
+
+            <div class="field">
+
+                <label for="payment">
+                    Method of Payment <span class="required">*</span>
+                </label>
+
+                <select id="payment"
+                name="Preferred Payment Method"
+                required>
+
+                    <option value="">
+                        Please choose your preferred method
+                    </option>
+
+                    <option value="Mastercard">Mastercard</option>
+
+                    <option value="Visa">Visa</option>
+
+                    <option value="Amex">Amex</option>
+
+                    <option value="Interac e-Transfer">
+                        Interac e-Transfer
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="payment-box">
+
+                <h3>Interac e-Transfer Instructions</h3>
+
+                <p>
+                    For Interac e-Transfer payments, use the following
+                    official payment email address:
+                </p>
+
+                <a class="payment-email"
+                href="mailto:VancouverGiftExpo.ca2027@gmail.com">
+                    VancouverGiftExpo.ca2027@gmail.com
+                </a>
+
+                <p>
+                    Please request the current security question and answer
+                    privately from the organizer with your payment instructions.
+                </p>
+
+                <p style="margin-top:12px;">
+                    Include your company name and the relevant show
+                    in the payment message or reference, and retain your
+                    payment confirmation.
+                </p>
+
+            </div>
+
+            <div class="payment-box">
+
+                <h3>Card Payment Options</h3>
+
+                <p>
+                    Mastercard, Visa and American Express are listed as
+                    preferred card payment methods. After your application
+                    is reviewed, the organizer will provide the approved
+                    payment instructions and arrangements.
+                </p>
+
+                <p style="margin-top:10px;">
+                    Do not enter your card number, expiry date or security
+                    code in this application form.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 8: ADDITIONAL INFORMATION -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">8</span>Additional Information</h2>
+                <p>Tell us anything else that may help us process your application.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field full">
+
+                    <label for="referral">
+                        How did you hear about Vancouver Gift Expo?
+                    </label>
+
+                    <select id="referral"
+                    name="How Did You Hear About Us">
+
+                        <option value="">Select an option</option>
+                        <option>Facebook</option>
+                        <option>Instagram</option>
+                        <option>Google Search</option>
+                        <option>Previous Exhibitor</option>
+                        <option>Business Referral</option>
+                        <option>Email Invitation</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="field full">
+
+                    <label for="additional">
+                        Additional Comments or Questions
+                    </label>
+
+                    <textarea id="additional"
+                    name="Additional Comments"
+                    placeholder="Share any additional information or questions for the organizer."></textarea>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 9: EXHIBITOR AGREEMENT -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2><span class="number">9</span>Exhibitor Agreement</h2>
+                <p>Please read the policies and confirm your agreement.</p>
+            </div>
+
+            <p style="font-size:14px; margin-bottom:15px;">
+
+                By submitting this application, I confirm that the information
+                provided is accurate and that I am authorized to submit this
+                application on behalf of the company or business listed above.
+
+            </p>
+
+            <p style="font-size:14px; margin-bottom:15px;">
+
+                I understand that submitting an application does not
+                automatically guarantee acceptance, booth availability
+                or a specific booth location. Booth assignments and
+                participation are subject to organizer approval and
+                applicable exhibitor terms.
+
+            </p>
+
+            <p style="font-size:14px; margin-bottom:18px;">
+
+                I acknowledge that I am responsible for reviewing the
+                applicable exhibitor requirements, payment arrangements,
+                cancellation conditions and event policies.
+
+            </p>
+
+            <p style="margin-bottom:18px;">
+
+                Please read:
+
+                <a href="policies.html" class="terms-link">
+                    Vancouver Gift Expo Exhibitor Policies and Terms
+                </a>.
+
+            </p>
+
+            <div class="check-item">
+
+                <input type="checkbox"
+                id="agreement"
+                name="Exhibitor Agreement"
+                value="Accepted"
+                required>
+
+                <label for="agreement">
+
+                    I have read and agree to the applicable exhibitor
+                    policies and terms, and I confirm that the information
+                    in this application is accurate.
+
+                    <span class="required">*</span>
+
+                </label>
+
+            </div>
+
+            <div class="form-grid" style="margin-top:22px;">
+
+                <div class="field">
+
+                    <label for="authorized-name">
+                        Authorized Representative Name
+                        <span class="required">*</span>
+                    </label>
+
+                    <input id="authorized-name"
+                    type="text"
+                    name="Authorized Representative Name"
+                    required>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="position">Position / Title</label>
+
+                    <input id="position"
+                    type="text"
+                    name="Position or Title">
+
+                </div>
+
+                <div class="field">
+
+                    <label for="application-date">
+                        Date <span class="required">*</span>
+                    </label>
+
+                    <input id="application-date"
+                    type="date"
+                    name="Application Date"
+                    required>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SUBMISSION -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <h2>Submit Your Application</h2>
+                <p>Review your information before sending your application.</p>
+            </div>
+
+            <div class="notice">
+
+                After submission, your application will be sent to the
+                Vancouver Gift Expo application inbox. The organizer
+                will review your details and contact you regarding
+                availability, approval and next steps.
+
+            </div>
+
+            <div class="submit-area">
+
+                <button type="submit" class="submit-button">
+                    SUBMIT EXHIBITOR APPLICATION
+                </button>
+
+                <p class="submit-note">
+                    Please ensure all required fields are completed
+                    before submitting.
+                </p>
+
+            </div>
+
+        </section>
+
+    </form>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>Vancouver Gift Expo</h3>
+
+            <p>
+                Discover new products, connect with buyers
+                and grow your business.
+            </p>
+
+            <p style="margin-top:10px;">
+                PNE Forum Building<br>
+                2901 East Hastings Street<br>
+                Vancouver, BC, Canada
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Contact Us</h3>
+
+            <p>Phone: 604.767.0400</p>
+
+            <p>
+                Email:
+
+                <a href="mailto:VancouverGiftExpo.ca2027@gmail.com">
+                    VancouverGiftExpo.ca2027@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="exhibitors.html">Exhibitors</a>
+                <a href="exhibitor.html">Apply to Exhibit</a>
+                <a href="directory.html">Exhibition Directory</a>
+                <a href="policies.html">Exhibitor Policies</a>
+                <a href="buyers.html">Buyers</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2027 Vancouver Gift Expo. All rights reserved.
+    </div>
+
+</footer>
+
+<!-- PRICE CALCULATOR SCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // BOOTH PRICES IN CANADIAN DOLLARS
+
+    const boothPrices = {
+        "6 × 10 Handmade Booth – $899 plus applicable GST": 899,
+        "10 × 10 – $1,450": 1450,
+        "10 × 15 – $2,075": 2075,
+        "10 × 20 – $2,800": 2800,
+        "10 × 30 – $4,050": 4050,
+        "20 × 20 – $5,400": 5400
+    };
+
+    // OTHER PRICES
+
+    const cornerPrice = 150;
+
+    const table4Price = 75;
+    const table6Price = 80;
+    const table8Price = 85;
+
+    const gstRate = 0.05;
+    const depositRate = 0.50;
+
+    // GET FORM ELEMENTS
+
+    const boothSize = document.getElementById("booth-size");
+    const quantity = document.getElementById("quantity");
+    const cornerQuantity = document.getElementById("corner-quantity");
+    const cornerPreference = document.getElementById("corner");
+
+    const table4 = document.getElementById("table4");
+    const table6 = document.getElementById("table6");
+    const table8 = document.getElementById("table8");
+
+    const form = document.getElementById("application");
+
+    // FORMAT MONEY
+
+    function money(amount) {
+
+        return new Intl.NumberFormat("en-CA", {
+            style: "currency",
+            currency: "CAD"
+        }).format(amount);
+
+    }
+
+    // GET A SAFE WHOLE NUMBER FROM AN INPUT
+
+    function getQuantity(element) {
+
+        const value = Number(element.value);
+
+        if (!Number.isFinite(value) || value < 0) {
+            return 0;
+        }
+
+        return Math.floor(value);
+
+    }
+
+    // UPDATE THE CALCULATOR
+
+    function calculateTotal() {
+
+        const selectedBooth = boothSize.value;
+
+        const boothPrice = boothPrices[selectedBooth] || 0;
+
+        const boothCount = getQuantity(quantity);
+
+        const cornerCount = getQuantity(cornerQuantity);
+
+        const table4Count = getQuantity(table4);
+
+        const table6Count = getQuantity(table6);
+
+        const table8Count = getQuantity(table8);
+
+        // CALCULATE EACH ITEM
+
+        const boothTotal = boothPrice * boothCount;
+
+        const cornerTotal = cornerPrice * cornerCount;
+
+        const table4Total = table4Price * table4Count;
+
+        const table6Total = table6Price * table6Count;
+
+        const table8Total = table8Price * table8Count;
+
+        const furnitureTotal =
+            table4Total +
+            table6Total +
+            table8Total;
+
+        // CALCULATE SUBTOTAL
+
+        const subtotal =
+            boothTotal +
+            cornerTotal +
+            furnitureTotal;
+
+        // GST CALCULATION
+
+        const gst = subtotal * gstRate;
+
+        // FINAL TOTAL
+
+        const grandTotal = subtotal + gst;
+
+        // DEPOSIT AND BALANCE
+
+        const deposit = Math.round(grandTotal * 50) / 100;
+
+        const balance = grandTotal - deposit;
+
+        // DISPLAY THE RESULTS
+
+        document.getElementById("calc-booth").textContent =
+            money(boothTotal);
+
+        document.getElementById("calc-corner").textContent =
+            money(cornerTotal);
+
+        document.getElementById("calc-table4").textContent =
+            money(table4Total);
+
+        document.getElementById("calc-table6").textContent =
+            money(table6Total);
+
+        document.getElementById("calc-table8").textContent =
+            money(table8Total);
+
+        document.getElementById("calc-subtotal").textContent =
+            money(subtotal);
+
+        document.getElementById("calc-gst").textContent =
+            money(gst);
+
+        document.getElementById("calc-total").textContent =
+            money(grandTotal);
+
+        document.getElementById("calc-deposit").textContent =
+            money(deposit);
+
+        document.getElementById("calc-balance").textContent =
+            money(balance);
+
+        // UPDATE HIDDEN FORM FIELDS
+
+        document.getElementById("hidden-booth-total").value =
+            money(boothTotal);
+
+        document.getElementById("hidden-corner-total").value =
+            money(cornerTotal);
+
+        document.getElementById("hidden-furniture-total").value =
+            money(furnitureTotal);
+
+        document.getElementById("hidden-subtotal").value =
+            money(subtotal);
+
+        document.getElementById("hidden-gst").value =
+            money(gst);
+
+        document.getElementById("hidden-grand-total").value =
+            money(grandTotal);
+
+        document.getElementById("hidden-deposit").value =
+            money(deposit);
+
+        document.getElementById("hidden-balance").value =
+            money(balance);
+
+        // LIMIT CORNER QUANTITY TO THE NUMBER OF BOOTHS
+
+        cornerQuantity.max = boothCount;
+
+        if (getQuantity(cornerQuantity) > boothCount) {
+            cornerQuantity.value = boothCount;
+        }
+
+    }
+
+    // RECALCULATE WHENEVER AN EXHIBITOR CHANGES A SELECTION
+
+    const calculatorInputs = [
+        boothSize,
+        quantity,
+        cornerQuantity,
+        table4,
+        table6,
+        table8
+    ];
+
+    calculatorInputs.forEach(function (element) {
+
+        element.addEventListener("input", calculateTotal);
+
+        element.addEventListener("change", calculateTotal);
+
+    });
+
+    // CHECK CORNER BOOTH REQUESTS BEFORE SUBMISSION
+
+    form.addEventListener("submit", function (event) {
+
+        const boothCount = getQuantity(quantity);
+
+        const cornerCount = getQuantity(cornerQuantity);
+
+        if (cornerCount > boothCount) {
+
+            event.preventDefault();
+
+            alert(
+                "The number of corner booths cannot exceed the number of booths requested."
+            );
+
+            cornerQuantity.focus();
+
+            return;
+
+        }
+
+        if (
+            cornerCount > 0 &&
+            cornerPreference.value.startsWith("No")
+        ) {
+
+            event.preventDefault();
+
+            alert(
+                "You selected No for a corner booth but entered a corner booth quantity. Please correct your selection."
+            );
+
+            cornerPreference.focus();
+
+            return;
+
+        }
+
+        // MAKE SURE THE HIDDEN TOTALS ARE CURRENT
+
+        calculateTotal();
+
+    });
+
+    // INITIAL CALCULATION
+
+    calculateTotal();
+
+});
+
+</script>
+
+<!-- HAMBURGER MENU SCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("menuToggle");
+
+    const mainMenu = document.getElementById("mainMenu");
+
+    // OPEN AND CLOSE THE MENU
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mainMenu.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    // CLOSE THE MENU AFTER CLICKING A LINK
+
+    mainMenu.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            mainMenu.classList.remove("open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+            );
+
+        });
+
+    });
+
+    // CLOSE THE MENU WHEN CLICKING OUTSIDE IT
+
+    document.addEventListener("click", function (event) {
+
+        if (
+            !mainMenu.contains(event.target) &&
+            !menuToggle.contains(event.target)
+        ) {
+
+            mainMenu.classList.remove("open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+            );
+
+        }
+
+    });
+
+    // CLOSE THE MENU USING ESCAPE
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+
+            mainMenu.classList.remove("open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+            );
+
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+```
