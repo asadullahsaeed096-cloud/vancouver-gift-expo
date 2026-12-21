@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vancouver Gift Expo | Discover. Connect. Exhibit.</title>
+
+    <style>
+        :root {
+            --navy: #101B55;
+            --cyan: #08BDEB;
+            --coral: #F52E55;
+            --gold: #FFBD32;
+            --white: #FFFFFF;
+            --light-bg: #F3F6FC;
+            --dark-text: #17243B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--dark-text);
+            background: var(--white);
+            line-height: 1.6;
+        }
+
+        /* STICKY WEBSITE HEADER */
+        header {
+            background: var(--navy);
+            padding: 10px 5%;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+        }
+
+        /* THREE-LINE MENU */
+        .menu-toggle {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255,255,255,0.8);
+            border-radius: 7px;
+            padding: 7px 12px;
+            font-size: 25px;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .menu-toggle:hover {
+            background: var(--cyan);
+            color: var(--navy);
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            margin-right: auto;
+        }
+
+        .logo img {
+            width: 210px;
+            height: 75px;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* HEADER NAVIGATION */
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: var(--cyan);
+        }
+
+        /* DROPDOWN MENU PANEL */
+        .menu-panel {
+            position: absolute;
+            top: 100%;
+            left: 5%;
+            width: 270px;
+            background: var(--white);
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 15px;
+            display: none;
+        }
+
+        .menu-panel.open {
+            display: block;
+        }
+
+        .menu-panel a {
+            display: block;
+            padding: 13px 15px;
+            color: var(--navy);
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px solid #E8ECF4;
+            border-radius: 5px;
+        }
+
+        .menu-panel a:hover {
+            background: var(--light-bg);
+            color: var(--coral);
+        }
+
+        .menu-panel a:last-child {
+            border-bottom: none;
+        }
+
+        .menu-heading {
+            color: var(--navy);
+            font-weight: 900;
+            padding: 10px 15px;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* MAIN HERO BANNER */
+        .hero {
+            background: linear-gradient(
+                120deg,
+                #101B55 0%,
+                #183A83 60%,
+                #08BDEB 100%
+            );
+            color: var(--white);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--cyan);
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: 0 auto 30px;
+        }
+
+        /* ACTION BUTTONS */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 26px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-exhibit {
+            background: var(--coral);
+            color: var(--white);
+        }
+
+        .btn-exhibit:hover {
+            background: #D91F45;
+            transform: translateY(-3px);
+        }
+
+        .btn-visitor {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-visitor:hover {
+            background: #F0AA12;
+            transform: translateY(-3px);
+        }
+
+        /* EVENT HIGHLIGHT */
+        .event-strip {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* INFORMATION SECTIONS */
+        .section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .section-light {
+            background: var(--light-bg);
+        }
+
+        .section h2 {
+            color: var(--navy);
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .section-intro {
+            max-width: 650px;
+            margin: 0 auto 35px;
+        }
+
+        /* INFORMATION CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px 22px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(16, 27, 85, 0.08);
+            border-top: 5px solid var(--cyan);
+        }
+
+        .card h3 {
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .card:nth-child(2) {
+            border-top-color: var(--coral);
+        }
+
+        .card:nth-child(3) {
+            border-top-color: var(--gold);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer span {
+            color: var(--cyan);
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 768px) {
+            header {
+                padding: 8px 4%;
+                gap: 12px;
+                flex-wrap: nowrap;
+            }
+
+            .logo img {
+                width: 155px;
+                height: 60px;
+            }
+
+            header nav {
+                display: none;
+            }
+
+            .menu-panel {
+                left: 0;
+                width: min(290px, 85vw);
+            }
+
+            .hero {
+                padding: 70px 20px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .section h2 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+    <header>
+
+        <!-- THREE-LINE MENU BUTTON -->
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainMenu">
+            ☰
+        </button>
+
+        <!-- OFFICIAL LOGO -->
+        <a href="index.html" class="logo">
+            <img src="images/logo.png"
+                 alt="Vancouver Gift Expo Logo">
+        </a>
+
+        <!-- DESKTOP NAVIGATION -->
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="index.html#about">ABOUT</a>
+            <a href="exhibitors.html">EXHIBITORS</a>
+            <a href="buyers.html">BUYERS</a>
+            <a href="directory.html">DIRECTORY</a>
+            <a href="policies.html">POLICIES</a>
+        </nav>
+
+        <!-- CLICKABLE MENU PANEL -->
+        <div class="menu-panel" id="mainMenu">
+
+            <div class="menu-heading">
+                VANCOUVER GIFT EXPO
+            </div>
+
+            <a href="index.html">HOME</a>
+            <a href="index.html#about">ABOUT THE EXPO</a>
+            <a href="exhibitors.html">EXHIBITOR INFORMATION</a>
+            <a href="exhibitor.html">APPLY TO EXHIBIT</a>
+            <a href="buyers.html">BUYER INFORMATION</a>
+            <a href="directory.html">EXHIBITOR DIRECTORY</a>
+            <a href="policies.html">EVENT POLICIES</a>
+            <a href="index.html#contact">CONTACT US</a>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN BANNER -->
+    <section class="hero" id="home">
+
+        <div class="hero-label">
+            VANCOUVER'S GIFT & WHOLESALE EXHIBITION
+        </div>
+
+        <h1>
+            DISCOVER. CONNECT.<br>
+            <span>EXHIBIT.</span>
+        </h1>
+
+        <p>
+            Bringing together gift suppliers, independent brands,
+            retailers and buyers. Discover new products and
+            exciting business opportunities.
+        </p>
+
+        <div class="buttons">
+
+            <a href="exhibitor.html" class="btn btn-exhibit">
+                APPLY TO EXHIBIT
+            </a>
+
+            <a href="buyers.html" class="btn btn-visitor">
+                VISITOR INFORMATION
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- EVENT ANNOUNCEMENT -->
+    <div class="event-strip">
+        VANCOUVER GIFT EXPO 2027 |
+        MARCH 9–11 & SEPTEMBER 12–14, 2027
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="section section-light" id="about">
+
+        <h2>WELCOME TO VANCOUVER GIFT EXPO</h2>
+
+        <p class="section-intro">
+            A meeting place for innovative brands, gift suppliers,
+            retailers and industry professionals. Explore products,
+            build relationships and discover new opportunities.
+        </p>
+
+    </section>
+
+    <!-- EXHIBITOR AND VISITOR INFORMATION -->
+    <section class="section" id="exhibitors">
+
+        <h2>BE PART OF THE EXPO</h2>
+
+        <p class="section-intro">
+            Showcase your products, introduce your brand
+            and connect with potential retail buyers.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>EXHIBIT WITH US</h3>
+                <p>
+                    Showcase your products and grow your
+                    business through exhibition opportunities.
+                </p>
+                <br>
+                <a href="exhibitor.html" class="btn btn-exhibit">
+                    APPLY NOW
+                </a>
+            </div>
+
+            <div class="card" id="visitors">
+                <h3>VISIT THE EXPO</h3>
+                <p>
+                    Discover new collections, meet suppliers
+                    and explore exciting products.
+                </p>
+                <br>
+                <a href="buyers.html" class="btn btn-visitor">
+                    VISITOR INFORMATION
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>MAKE CONNECTIONS</h3>
+                <p>
+                    Meet independent brands, manufacturers,
+                    retailers and business professionals.
+                </p>
+                <br>
+                <a href="directory.html" class="btn btn-visitor">
+                    EXPLORE DIRECTORY
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section-light" id="contact">
+
+        <h2>GET IN TOUCH</h2>
+
+        <p>
+            Interested in exhibiting or visiting?
+            Contact our event team for more information.
+        </p>
+
+        <p style="margin-top: 15px;">
+            <strong>Email:</strong>
+            <a href="mailto:VancouverGiftExpo.ca2027@gmail.com">
+                VancouverGiftExpo.ca2027@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            <a href="tel:6047670400">604.767.0400</a>
+        </p>
+
+    </section>
+
+    <!-- WEBSITE FOOTER -->
+    <footer>
+        <p>
+            &copy; 2027 Vancouver <span>Gift Expo</span>.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- MENU FUNCTIONALITY -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const mainMenu = document.getElementById("mainMenu");
+
+        function closeMenu() {
+            mainMenu.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+            menuToggle.innerHTML = "☰";
+        }
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = mainMenu.classList.toggle("open");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+            menuToggle.innerHTML = isOpen ? "✕" : "☰";
+        });
+
+        mainMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", closeMenu);
+        });
+
+        document.addEventListener("click", function (event) {
+            if (
+                !mainMenu.contains(event.target) &&
+                !menuToggle.contains(event.target)
+            ) {
+                closeMenu();
+            }
+        });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                closeMenu();
+            }
+        });
+    </script>
+
+</body>
+</html>
